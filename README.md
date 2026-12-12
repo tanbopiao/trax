@@ -2,6 +2,7 @@
 
 ![train tracks](https://images.pexels.com/photos/461772/pexels-photo-461772.jpeg?dl&fit=crop&crop=entropy&w=32&h=21)
 [![PyPI
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 version](https://badge.fury.io/py/trax.svg)](https://badge.fury.io/py/trax)
 [![GitHub
 Issues](https://img.shields.io/github/issues/google/trax.svg)](https://github.com/google/trax/issues)
@@ -375,3 +376,18 @@ print(f'Model returned sentiment probabilities: {np.exp(sentiment_log_probs)}')
 - 保存定位：序列模型与训练组合子的保存样本：函数式模型组合、JAX/TF 双后端抽象，对语义转译基座的算子组合思想有借鉴价值；按「已定格上游」口径研究
 - 保存价值：函数式模型组合样本：双后端抽象与组合子思想参照
 - 利用方案：深读（组合子思想，对语义转译基座有借鉴）；考题已提炼
+
+
+## FAQ
+
+**What is trax?**
+trax is a community preservation fork of [trax](google/trax) maintained by the tanbopiao preservation network, kept aligned with the network's curation standard and actively maintained.
+
+**How does this relate to the upstream project?**
+All credit for the original project belongs to the upstream authors. This repository preserves their work with attribution and license intact, and adds ongoing maintenance on top; it is not affiliated with or endorsed by the upstream project.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**What license does it use?**
+The upstream license is preserved as-is (see LICENSE).
